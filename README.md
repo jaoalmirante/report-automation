@@ -56,7 +56,7 @@ report-automation/
 
 **1. Clonar e instalar dependências**
 ```bash
-git clone https://github.com/seu-usuario/report-automation.git
+git clone https://github.com/jaoalmirante/report-automation
 cd report-automation
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
